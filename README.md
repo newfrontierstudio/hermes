@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hermes-icon.png" width="250" alt="Hermes">
+  <img src="hermes-icon.png" width="200" alt="Hermes">
 </p>
 
 # Hermes
