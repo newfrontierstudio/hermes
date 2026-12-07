@@ -10,10 +10,9 @@ ZOOstudio の後継です。TVRock も TVTest も要らない、単体で動く�
 
 ## インストール
 
-Releases から `Hermes-0.1.13-Setup-x64.exe` をダウンロードして実行してください。
+Releases から `Hermes-0.1.14-Setup-x64.exe` をダウンロードして実行してください。
 
 - 受信まわりのユーザーランド一式（DriverHost、BonDriver、ファームウェア）はインストーラーに同梱しています
-- px4_drv ドライバー本体（WinUSB）のセットアップは別途必要です
 - アンインストールしても、録画ファイルと設定は削除されません
 
 ## ZOOstudio からの移行
