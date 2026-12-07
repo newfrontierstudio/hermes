@@ -21,14 +21,14 @@ Releases から `Hermes-0.1.14-Setup-x64.exe` をダウンロードして実行�
 
 ## px4_drv の改変について
 
-Hermes は px4_drv（GPL v2）の改変版を使っています。改変内容は次の通りです。
+Hermes に同梱しているのは、独自に改変したカスタム版の px4_drv（GPL v2）です。改変内容は次の通りです。
 
 - ログの配線：共通コードにあったログの仕組みを Windows 側に接続し、DriverHost の起動・終了、チューナーの開閉、選局の成否をファイルに残すようにした
 - MessageBox の抑止条件の統一：CreateBonDriver 失敗時だけ無条件に出ていた MessageBox を、他の箇所と同じく設定で抑止できるようにした（画面のないセッションで止まる問題の修正）
 - チューナーの割り当て順：空きレシーバの探索がアドレス順で不定だったのを、Index 順にした
 - DriverHost のトレイアイコンを無効化した
 
-改変版のソースコードは https://github.com/newfrontierstudio/px4drv-build で公開しています。
+カスタム版のソースコードは https://github.com/newfrontierstudio/px4drv-build で公開しています。
 
 ## 不具合報告
 
