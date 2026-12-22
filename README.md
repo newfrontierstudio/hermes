@@ -4,7 +4,7 @@
 
 # Hermes
 
-受信エンジン「MentalRay」を、Rustで作り直しました。
+同じ番組で、録画TSは約半分。画質そのまま、容量半分。Rust製受信エンジンMentalRayによるものです。
 
 Hermesは、テレビ番組の予約と録画をまとめて扱うWindowsアプリです。その心臓部が、受信エンジンのMentalRayです。
 
