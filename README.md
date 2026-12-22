@@ -24,7 +24,7 @@ MentalRayは、放送を受け取って録画へ渡す一番大事な部分を�
 
 MentalRayは、放送データを受け取る専用の流れを持ち、常時汲み続けます。選局やカードの処理は別の流れで並行して行うため、そちらで手間取っても受信は止まりません。
 
-![MentalRayと従来のBonDriverの違い](https://github.com/newfrontierstudio/hermes/releases/download/v0.1.124/mr-vs-bondriver.png)
+![MentalRayと従来のBonDriverの違い](https://github.com/newfrontierstudio/hermes/releases/download/v0.1.129/mr-vs-bondriver.png)
 
 ## 互換性
 
@@ -48,7 +48,7 @@ Hermesへ移っても、使い慣れたTVTest／TVRockの環境へ戻っても�
 
 ## インストール
 
-Releases から `Hermes-0.1.124-Setup-x64.exe` をダウンロードして実行してください。
+Releases から `Hermes-0.1.129-Setup-x64.exe` をダウンロードして実行してください。
 
 - 受信に必要なものはインストーラーに同梱しています
 - アンインストールしても、録画ファイルと設定は削除されません
