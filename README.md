@@ -24,7 +24,7 @@ MentalRayは、放送を受け取って録画へ渡す一番大事な部分を�
 
 MentalRayは、放送データを受け取る専用の流れを持ち、常時汲み続けます。選局やカードの処理は別の流れで並行して行うため、そちらで手間取っても受信は止まりません。
 
-![MentalRayと従来のBonDriverの違い](https://github.com/newfrontierstudio/hermes/releases/download/v0.1.156/mr-vs-bondriver.png)
+![MentalRayと従来のBonDriverの違い](https://github.com/newfrontierstudio/hermes/releases/download/v0.1.129/mr-vs-bondriver.png)
 
 ## 互換性
 
