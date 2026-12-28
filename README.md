@@ -4,7 +4,7 @@
 
 # Hermes
 
-同じ番組で、録画TSは約半分。画質そのまま、容量半分。Rust製受信エンジンMentalRayによるものです。
+Rust製受信エンジンMentalRayを心臓部に、録画を途中で終わらせないことを目指したWindowsアプリです。
 
 Hermesは、テレビ番組の予約と録画をまとめて扱うWindowsアプリです。その心臓部が、受信エンジンのMentalRayです。
 
