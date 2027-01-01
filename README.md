@@ -9,23 +9,13 @@ Rust製受信エンジンMentalRayを心臓部に、録画を途中で終わら�
 HermesだけでなくTVTest/TVRockでも使えます。
 
 最新版: Hermes 0.1.462
-https://github.com/newfrontierstudio/hermes/releases/tag/v0.1.462録画中でもstoneでプレビューできます。
-
-HermesだけでなくTVTest/TVRockでも使えます。
-
-最新版: Hermes 0.1.462
-https://github.com/newfrontierstudio/hermes/releases/tag/v0.1.462録画中でもstoneでプレビューできます。
-
-HermesだけでなくTVTest/TVRockでも使えます。
-
-最新版: Hermes 0.1.462
 https://github.com/newfrontierstudio/hermes/releases/tag/v0.1.462
 
 Hermesは、テレビ番組の予約と録画をまとめて扱うWindowsアプリです。その心臓部が、受信エンジンのMentalRayです。
 
 MentalRayは、放送を受け取って録画へ渡す一番大事な部分を、Rustで新しく作ったものです。速く、安定して、長く使える受信を目指しています。
 
-録画は途中で終わらせません。受信が止まっても、終了時刻まで再接続して、同じファイルへ録画を続けます。録画中でも、録画を止めずにMPC-BEでプレビューできます。
+録画は途中で終わらせません。受信が止まっても、終了時刻まで再接続して、同じファイルへ録画を続けます。録画中でもstoneでプレビューできます。
 
 ## MentalRay
 
@@ -55,7 +45,7 @@ Hermesへ移っても、使い慣れたTVTest／TVRockの環境へ戻っても�
 
 - 番組表を見ながら、見たい番組を予約できます。
 - キーワードで番組を自動検索し、見つかった番組を予約できます。
-- 録画中の番組を、録画を止めずにMPC-BEでプレビューできます。
+- 録画中の番組を、録画を止めずにstoneでプレビューできます。
 - 録画済み番組を一覧から選び、すぐに再生できます。
 - 録画先やファイル名を、使いやすい形に設定できます。
 
