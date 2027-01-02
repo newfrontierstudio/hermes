@@ -8,8 +8,8 @@ Rust製受信エンジンMentalRayを心臓部に、録画を途中で終わら�
 
 HermesだけでなくTVTest/TVRockでも使えます。
 
-最新版: Hermes 0.1.462
-https://github.com/newfrontierstudio/hermes/releases/tag/v0.1.462
+最新版: Hermes 0.1.545
+https://github.com/newfrontierstudio/hermes/releases/tag/v0.1.545
 
 Hermesは、テレビ番組の予約と録画をまとめて扱うWindowsアプリです。その心臓部が、受信エンジンのMentalRayです。
 
@@ -53,7 +53,7 @@ Hermesへ移っても、使い慣れたTVTest／TVRockの環境へ戻っても�
 
 ## インストール
 
-Releases から `Hermes-0.1.462-Setup-x64.exe` をダウンロードして実行してください。
+Releases から `Hermes-0.1.545-Setup-x64.exe` をダウンロードして実行してください。
 
 - 受信に必要なものはインストーラーに同梱しています
 - アンインストールしても、録画ファイルと設定は削除されません
